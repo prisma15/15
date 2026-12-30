@@ -28,7 +28,7 @@ export const INVITATION_CONFIG = {
   venueName: 'La Dominga Salón de Fiestas',
   venueCity: 'San Isidro, Catamarca',
   mapsQuery: 'La Dominga Salon de Fiestas San Isidro Catamarca',
-  whatsappNumber: '5493834960352',
+  whatsappNumber: '5493834068625',
   assets: {
     musicPaths: ['./musica/cancion.mp3', './musica/cancion.m4a'],
     videoPaths: ['./video/fondo.mp4', './video/fondo.webm'],
